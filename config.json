@@ -1,0 +1,13 @@
+{
+  "anio": 2026,
+  "zonaHoraria": "America/Argentina/Buenos_Aires",
+  "ultimoDia": 24,
+  "maxCaracteres": 4000,
+  "puntosPorPuesto": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+  "puntoPorParticipar": 1,
+  "baneados": [],
+  "llm": {
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "modelo": "openai/gpt-oss-120b"
+  }
+}

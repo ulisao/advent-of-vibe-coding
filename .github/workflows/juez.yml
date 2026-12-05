@@ -1,0 +1,50 @@
+name: Juez
+on:
+  schedule:
+    - cron: "15 3 * * *"   # 00:15 hora de Argentina: juzga el día que terminó
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: "Día a juzgar (vacío = el de ayer)"
+        required: false
+      rejuzgar:
+        description: "Volver a juzgar aunque ya tenga resultados"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: datos
+  cancel-in-progress: false
+jobs:
+  juzgar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Juzgar
+        run: node scripts/juez.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          DIA: ${{ inputs.dia }}
+          REJUZGAR: ${{ inputs.rejuzgar }}
+      - name: Regenerar datos del sitio
+        run: node scripts/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar
+        run: |
+          git config user.name "advent-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet || (git commit -m "Resultados del juez" && git pull --rebase && git push)
+  publicar:
+    needs: juzgar
+    uses: ./.github/workflows/publicar.yml

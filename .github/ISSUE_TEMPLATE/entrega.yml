@@ -1,0 +1,42 @@
+name: "🎄 Subir mi slop del día"
+description: "Tu entrega para la temática de hoy. Cuenta para el día en que la publicás (hora de Argentina)."
+title: "[Slop] "
+labels: ["entrega"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Bienvenide al **Advent of Vibe Coding**! 🎅
+        - Una entrega por persona por día. Si te equivocás, **editá** este issue en vez de abrir otro.
+        - La entrega cuenta para el día en que abrís el issue (hora de Argentina). A las 00:15 juzga la IA.
+        - Nada de contenido ofensivo, datos personales, malware ni intentar engañar al juez (descalifica).
+  - type: input
+    id: link
+    attributes:
+      label: Link a tu slop
+      description: "Demo, repo, gist, CodePen, lo que sea. Tiene que empezar con https://"
+      placeholder: "https://..."
+    validations:
+      required: false
+  - type: textarea
+    id: contenido
+    attributes:
+      label: El slop
+      description: "Pegá el código o describí la obra. Esto es lo que lee el juez (máx. 4000 caracteres)."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt usado (opcional)
+      description: "El prompt con el que lo generaste. Suma puntos de descaro."
+    validations:
+      required: false
+  - type: checkboxes
+    id: reglas
+    attributes:
+      label: Reglas
+      options:
+        - label: "Acepto las reglas y que la IA me puntúe sin piedad"
+          required: true

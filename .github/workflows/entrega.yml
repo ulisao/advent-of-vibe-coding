@@ -1,0 +1,38 @@
+name: Entrega
+on:
+  issues:
+    types: [opened, edited, reopened, labeled, unlabeled, closed]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: datos
+  cancel-in-progress: false
+jobs:
+  validar:
+    if: contains(github.event.issue.labels.*.name, 'entrega')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Validar entrega
+        if: github.event.action == 'opened' || github.event.action == 'edited' || github.event.action == 'reopened'
+        run: node scripts/entrega.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Regenerar datos del sitio
+        run: node scripts/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar
+        run: |
+          git config user.name "advent-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || (git commit -m "Actualizar datos (#${{ github.event.issue.number }})" && git pull --rebase && git push)
+  publicar:
+    needs: validar
+    uses: ./.github/workflows/publicar.yml
