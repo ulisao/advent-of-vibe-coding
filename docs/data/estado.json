@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-05T01:31:29.557Z",
+  "generado": "2026-12-05T11:59:55.167Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 4,
+  "diaActual": 5,
   "puntosPorPuesto": [
     25,
     18,
@@ -39,6 +39,11 @@
       "dia": 4,
       "titulo": "La calculadora que alucina",
       "descripcion": "2 + 2 da lo que la IA sienta en ese momento, con total seguridad."
+    },
+    {
+      "dia": 5,
+      "titulo": "Juego de un solo prompt",
+      "descripcion": "Un juego hecho con un único prompt y sin tocar una línea a mano. Bugs incluidos de fábrica."
     }
   ],
   "entregas": [],
