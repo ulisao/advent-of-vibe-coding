@@ -23,7 +23,7 @@ if (cfg.baneados.map((b) => b.toLowerCase()).includes(autor.toLowerCase())) {
 const dia = diaDeAdviento(issue.created_at, cfg);
 if (dia === null) {
   if (!yaTiene("fuera-de-fecha")) {
-    await gh.comentar(issue.number, `🎅 Esta entrega se abrió fuera del calendario (1 al ${cfg.ultimoDia} de diciembre, hora de Argentina), así que no participa.`);
+    await gh.comentar(issue.number, `🎅 Esta entrega se abrió fuera del calendario (${cfg.primerDia || 1} al ${cfg.ultimoDia} de diciembre, hora de Argentina), así que no participa.`);
     await gh.etiquetar(issue.number, ["fuera-de-fecha"]);
     await gh.cerrar(issue.number);
   }

@@ -77,7 +77,7 @@ async function main() {
   const gh = github();
   const ayer = fechaLocal(Date.now() - 24 * 3600e3, cfg.zonaHoraria);
   const dia = Number(process.env.DIA) || (ayer.anio === cfg.anio && ayer.mes === 12 ? ayer.dia : 0);
-  if (!dia || dia > cfg.ultimoDia) { console.log("No hay día para juzgar."); return; }
+  if (!dia || dia < (cfg.primerDia || 1) || dia > cfg.ultimoDia) { console.log("No hay día para juzgar."); return; }
   const archivo = `data/resultados/dia-${pad(dia)}.json`;
   if (leerJSON(archivo) && process.env.REJUZGAR !== "true") { console.log(`El día ${dia} ya está juzgado.`); return; }
   const tema = temas.find((t) => t.dia === dia);

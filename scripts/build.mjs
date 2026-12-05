@@ -32,7 +32,7 @@ export function armarEstado({ cfg, temas, issues, resultadosPorDia, repo, ahora 
     votos: i.reactions?.["+1"] || 0,
   }));
   return {
-    generado: new Date(ahora).toISOString(), repo, anio: cfg.anio, ultimoDia: cfg.ultimoDia,
+    generado: new Date(ahora).toISOString(), repo, anio: cfg.anio, primerDia: cfg.primerDia || 1, ultimoDia: cfg.ultimoDia,
     zonaHoraria: cfg.zonaHoraria, diaActual,
     puntosPorPuesto: cfg.puntosPorPuesto, puntoPorParticipar: cfg.puntoPorParticipar,
     // Las temáticas futuras no se publican en el sitio: se revelan el día que abren.

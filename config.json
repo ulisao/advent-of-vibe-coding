@@ -1,9 +1,21 @@
 {
   "anio": 2026,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
+  "primerDia": 5,
   "ultimoDia": 24,
   "maxCaracteres": 4000,
-  "puntosPorPuesto": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+  "puntosPorPuesto": [
+    25,
+    18,
+    15,
+    12,
+    10,
+    8,
+    6,
+    4,
+    2,
+    1
+  ],
   "puntoPorParticipar": 1,
   "baneados": [],
   "llm": {

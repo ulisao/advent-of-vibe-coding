@@ -28,7 +28,7 @@ export function fechaLocal(instante, tz) {
 // Día del adviento (1..ultimoDia) al que pertenece un instante, o null si cae fuera.
 export function diaDeAdviento(instante, cfg) {
   const f = fechaLocal(instante, cfg.zonaHoraria);
-  if (f.anio !== cfg.anio || f.mes !== 12 || f.dia > cfg.ultimoDia) return null;
+  if (f.anio !== cfg.anio || f.mes !== 12 || f.dia < (cfg.primerDia || 1) || f.dia > cfg.ultimoDia) return null;
   return f.dia;
 }
 
