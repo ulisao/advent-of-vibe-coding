@@ -44,7 +44,7 @@ h1{font:900 clamp(34px,6.5vw,72px)/1.02 "Orbitron",sans-serif;margin:0 0 12px;te
 @keyframes flow2{50%{background-position:100% 100%}}
 .cta.off{animation:none;opacity:.55;filter:grayscale(.6);cursor:not-allowed}
 main{padding-bottom:60px}
-.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);margin-top:24px}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);margin-top:24px}
 @media(max-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:520px){.grid{gap:6px}}
 .door{position:relative;aspect-ratio:1/1;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.02));backdrop-filter:blur(6px);color:var(--ink);text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;padding:10px;overflow:hidden;transition:transform .25s,box-shadow .25s}
@@ -57,6 +57,8 @@ main{padding-bottom:60px}
 .door .t{font-size:12px;line-height:1.25;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .door .w{font:700 12px "Comic Neue",cursive;color:var(--oro);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .door.futuro{opacity:.5;cursor:default}
+.door.cerrado{opacity:.7;filter:saturate(.6)}
+.door.cerrado .badge{background:#1f7a3a}
 .door.futuro:hover{transform:none;box-shadow:none}
 .door.hoy{border:2px solid var(--neon);box-shadow:0 0 26px rgba(57,255,20,.55),inset 0 0 22px rgba(57,255,20,.2)}
 .door.hoy .n{color:var(--neon)}
@@ -148,21 +150,22 @@ function chips(){
 
 function calendario(){
   const doors=[];
-  for(let d=P();d<=E.ultimoDia;d++){
+  for(let d=1;d<=E.ultimoDia;d++){
     const t=tema(d),r=res(d),w=r&&r.resultados[0];
+    if(d<P()){doors.push(`<a class="door cerrado" href="#dia-${d}"><span class="badge">✅</span><span class="n">${d}</span><span class="t">${esc(t?.titulo)}</span><span class="w">✅ Completo</span></a>`);continue}
     if(d>E.diaActual){doors.push(`<div class="door futuro" aria-label="Día ${d}, todavía cerrado"><span class="n">${d}</span><span class="t">🔒 Se revela el ${d}/12</span></div>`);continue}
     const cls=d===E.diaActual?"door hoy":"door";
     const badge=d===E.diaActual?`<span class="badge">HOY</span>`:(!r?`<span class="badge">⏳</span>`:"");
     doors.push(`<a class="${cls}" href="#dia-${d}">${badge}<span class="n">${d}</span><span class="t">${esc(t?.titulo)}</span><span class="w">${w?"👑 @"+esc(w.usuario):`🎁 ${entregas(d).length} slops`}</span></a>`);
   }
   const t=hoy()&&tema(hoy());
-  const intro=!hoy()&&E.diaActual<P()?`<section class="panel"><div class="kicker">⏳ Cuenta regresiva</div><h2 class="rainbow">Arrancamos el ${P()} de diciembre</h2><p>A la medianoche (hora de Argentina) se abre la primera puerta con su temática. Andá calentando los prompts. 🤖🎄</p></section>`:"";
+  const intro=!hoy()&&E.diaActual<P()?`<section class="panel"><div class="kicker">⏳ Cuenta regresiva</div><h2 class="rainbow">Arrancamos el ${P()} de diciembre</h2><p>Los días 1 a ${P()-1} quedan como completos. A la medianoche (hora de Argentina) se abre la puerta ${P()} y empiezan las entregas. Andá calentando los prompts. 🤖🎄</p></section>`:"";
   return `${intro}${t?`<section class="panel"><div class="kicker">✨ Temática de hoy · Día ${hoy()}</div><h2 class="rainbow">${esc(t.titulo)}</h2><p>${esc(t.descripcion)}</p><a class="cta" href="${safeUrl(issueNew())}">🚀 Subir mi slop</a> <a href="#dia-${hoy()}" style="margin-left:12px">Ver entregas de hoy →</a></section>`:""}
   <div class="grid">${doors.join("")}</div>`;
 }
 
 function dia(d){
-  const t=d>=P()&&tema(d);
+  const t=tema(d);
   if(!t)return `<section class="panel"><h2>🔒 Día ${d}</h2><p>Esta puerta todavía no se abre. Paciencia, que la IA está entrenando.</p><a href="#calendario">← Volver al calendario</a></section>`;
   const r=res(d),list=entregas(d);
   let body;
@@ -179,8 +182,9 @@ function dia(d){
     body=`<h3>🎁 ${list.length} entregas ${d===E.diaActual?"hasta ahora":"esperando al juez"}</h3><div class="cards">${list.map(x=>`
       <article class="card"><div class="who"><img src="https://github.com/${user(x.usuario)}.png?size=56" alt="" loading="lazy"> @${esc(x.usuario)}</div>
       <a href="${safeUrl(x.url)}"><b>${esc(x.titulo)}</b></a><span class="muted">👍 ${x.votos} · ${new Date(x.creada).toLocaleTimeString("es-AR",{hour:"2-digit",minute:"2-digit",timeZone:E.zonaHoraria})} hs</span></article>`).join("")}</div>`;
-  }else body=`<div class="empty">🦗 Nadie subió slop ${d===E.diaActual?"todavía. ¡Sé la primera persona!":"este día."}</div>`;
-  return `<section class="panel"><a href="#calendario">← Calendario</a><div class="kicker" style="margin-top:10px">Día ${d} · puerta ${d-P()+1} de ${E.ultimoDia-P()+1}</div><h2 class="rainbow">${esc(t.titulo)}</h2><p>${esc(t.descripcion)}</p>
+  }else if(d<P())body=`<div class="empty">✅ Día completo. Este día pasó antes del arranque oficial del concurso, así que no tuvo entregas. Las entregas arrancan el ${P()} de diciembre.</div>`;
+  else body=`<div class="empty">🦗 Nadie subió slop ${d===E.diaActual?"todavía. ¡Sé la primera persona!":"este día."}</div>`;
+  return `<section class="panel"><a href="#calendario">← Calendario</a><div class="kicker" style="margin-top:10px">Día ${d} de ${E.ultimoDia}</div><h2 class="rainbow">${esc(t.titulo)}</h2><p>${esc(t.descripcion)}</p>
   ${d===E.diaActual?`<a class="cta" href="${safeUrl(issueNew())}">🚀 Subir mi slop</a><p class="muted">El juez se despierta a las 00:15 (hora de Argentina) y puntúa todo lo que se subió hoy.</p>`:""}${body}</section>`;
 }
 
@@ -195,7 +199,7 @@ function ranking(){
 
 function reglas(){
   return `<section class="panel"><h2 class="rainbow">📜 Reglas del slop</h2><ol class="rules">
-  <li>Del ${P()} al ${E.ultimoDia} de diciembre, cada día se revela una temática a la medianoche, hora de Argentina.</li>
+  <li>Cada día de diciembre (1 al ${E.ultimoDia}) se revela una temática a la medianoche, hora de Argentina. Las entregas arrancan el ${P()}: los días anteriores quedan marcados como completos.</li>
   <li>Subís tu slop con el botón <b>Subir mi slop</b>: se abre un formulario en GitHub (necesitás cuenta). Pegá el código o describí la obra, y si querés un link y el prompt que usaste.</li>
   <li><b>Una entrega por persona por día.</b> Si te equivocaste, editá tu issue; los duplicados se cierran solos.</li>
   <li>La entrega cuenta para el día en que la abrís. Hasta las 23:59 podés editarla.</li>

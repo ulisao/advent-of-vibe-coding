@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T01:11:44.557Z",
+  "generado": "2026-12-05T01:31:29.557Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
@@ -19,7 +19,28 @@
     1
   ],
   "puntoPorParticipar": 1,
-  "temas": [],
+  "temas": [
+    {
+      "dia": 1,
+      "titulo": "Hola Mundo con 47 dependencias",
+      "descripcion": "Un Hello World que necesite un node_modules más pesado que tu disco. Cuantas más capas de abstracción, mejor."
+    },
+    {
+      "dia": 2,
+      "titulo": "Landing de una startup de IA que no hace nada",
+      "descripcion": "Hero con gradiente, tres testimonios inventados, botón de 'Join the waitlist' y cero producto."
+    },
+    {
+      "dia": 3,
+      "titulo": "Lista de tareas con blockchain",
+      "descripcion": "Cada tarea es un NFT. Tachar algo cuesta gas."
+    },
+    {
+      "dia": 4,
+      "titulo": "La calculadora que alucina",
+      "descripcion": "2 + 2 da lo que la IA sienta en ese momento, con total seguridad."
+    }
+  ],
   "entregas": [],
   "resultados": [],
   "leaderboard": []
