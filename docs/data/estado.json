@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-06T11:57:52.652Z",
+  "generado": "2026-12-07T13:31:02.450Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 6,
+  "diaActual": 7,
   "puntosPorPuesto": [
     25,
     18,
@@ -49,6 +49,11 @@
       "dia": 6,
       "titulo": "Un README más largo que el código",
       "descripcion": "Badges, emojis, tabla de contenidos, roadmap a 5 años... para una función de 3 líneas."
+    },
+    {
+      "dia": 7,
+      "titulo": "Login con verificación infinita",
+      "descripcion": "Captcha, 2FA, 3FA, pregunta secreta y confirmación por paloma mensajera."
     }
   ],
   "entregas": [],
@@ -56,6 +61,11 @@
     {
       "dia": 5,
       "juzgado": "2026-12-06T11:57:52.314Z",
+      "resultados": []
+    },
+    {
+      "dia": 6,
+      "juzgado": "2026-12-07T13:31:02.025Z",
       "resultados": []
     }
   ],
