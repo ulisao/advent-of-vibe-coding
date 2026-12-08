@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-07T13:31:02.450Z",
+  "generado": "2026-12-08T14:29:49.563Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 7,
+  "diaActual": 8,
   "puntosPorPuesto": [
     25,
     18,
@@ -54,6 +54,11 @@
       "dia": 7,
       "titulo": "Login con verificación infinita",
       "descripcion": "Captcha, 2FA, 3FA, pregunta secreta y confirmación por paloma mensajera."
+    },
+    {
+      "dia": 8,
+      "titulo": "Dashboard de métricas inventadas",
+      "descripcion": "Gráficos que suben siempre, KPIs sin sentido y un 'Synergy Index' en tiempo real."
     }
   ],
   "entregas": [],
@@ -66,6 +71,11 @@
     {
       "dia": 6,
       "juzgado": "2026-12-07T13:31:02.025Z",
+      "resultados": []
+    },
+    {
+      "dia": 7,
+      "juzgado": "2026-12-08T14:29:49.169Z",
       "resultados": []
     }
   ],
