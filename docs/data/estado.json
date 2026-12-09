@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-08T14:29:49.563Z",
+  "generado": "2026-12-09T16:48:48.231Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 8,
+  "diaActual": 9,
   "puntosPorPuesto": [
     25,
     18,
@@ -59,6 +59,11 @@
       "dia": 8,
       "titulo": "Dashboard de métricas inventadas",
       "descripcion": "Gráficos que suben siempre, KPIs sin sentido y un 'Synergy Index' en tiempo real."
+    },
+    {
+      "dia": 9,
+      "titulo": "App del clima que adivina",
+      "descripcion": "Pronóstico basado en vibes. Bonus si consulta el horóscopo."
     }
   ],
   "entregas": [],
@@ -76,6 +81,11 @@
     {
       "dia": 7,
       "juzgado": "2026-12-08T14:29:49.169Z",
+      "resultados": []
+    },
+    {
+      "dia": 8,
+      "juzgado": "2026-12-09T16:48:47.742Z",
       "resultados": []
     }
   ],
