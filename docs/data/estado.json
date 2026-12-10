@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-09T16:48:48.231Z",
+  "generado": "2026-12-10T18:16:58.496Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 9,
+  "diaActual": 10,
   "puntosPorPuesto": [
     25,
     18,
@@ -64,6 +64,11 @@
       "dia": 9,
       "titulo": "App del clima que adivina",
       "descripcion": "Pronóstico basado en vibes. Bonus si consulta el horóscopo."
+    },
+    {
+      "dia": 10,
+      "titulo": "Arbolito de Navidad en CSS roto",
+      "descripcion": "Un arbolito que se desarma con solo mirarlo. Mientras más z-index: 99999, mejor."
     }
   ],
   "entregas": [],
@@ -86,6 +91,11 @@
     {
       "dia": 8,
       "juzgado": "2026-12-09T16:48:47.742Z",
+      "resultados": []
+    },
+    {
+      "dia": 9,
+      "juzgado": "2026-12-10T18:16:58.019Z",
       "resultados": []
     }
   ],
