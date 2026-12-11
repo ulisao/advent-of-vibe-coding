@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-10T18:16:58.496Z",
+  "generado": "2026-12-11T19:39:07.771Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 10,
+  "diaActual": 11,
   "puntosPorPuesto": [
     25,
     18,
@@ -69,6 +69,11 @@
       "dia": 10,
       "titulo": "Arbolito de Navidad en CSS roto",
       "descripcion": "Un arbolito que se desarma con solo mirarlo. Mientras más z-index: 99999, mejor."
+    },
+    {
+      "dia": 11,
+      "titulo": "Chatbot que solo dice '¡Excelente pregunta!'",
+      "descripcion": "Un asistente con mucha confianza y ninguna respuesta."
     }
   ],
   "entregas": [],
@@ -96,6 +101,11 @@
     {
       "dia": 9,
       "juzgado": "2026-12-10T18:16:58.019Z",
+      "resultados": []
+    },
+    {
+      "dia": 10,
+      "juzgado": "2026-12-11T19:39:07.377Z",
       "resultados": []
     }
   ],
