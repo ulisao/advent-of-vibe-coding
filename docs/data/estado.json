@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-11T19:39:07.771Z",
+  "generado": "2026-12-12T18:18:17.842Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 11,
+  "diaActual": 12,
   "puntosPorPuesto": [
     25,
     18,
@@ -74,6 +74,11 @@
       "dia": 11,
       "titulo": "Chatbot que solo dice '¡Excelente pregunta!'",
       "descripcion": "Un asistente con mucha confianza y ninguna respuesta."
+    },
+    {
+      "dia": 12,
+      "titulo": "Un SaaS para gestionar tus SaaS",
+      "descripcion": "Suscripción mensual para administrar tus suscripciones mensuales."
     }
   ],
   "entregas": [],
@@ -106,6 +111,11 @@
     {
       "dia": 10,
       "juzgado": "2026-12-11T19:39:07.377Z",
+      "resultados": []
+    },
+    {
+      "dia": 11,
+      "juzgado": "2026-12-12T18:18:17.279Z",
       "resultados": []
     }
   ],
