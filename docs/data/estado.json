@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-12T18:18:17.842Z",
+  "generado": "2026-12-13T17:48:45.944Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 12,
+  "diaActual": 13,
   "puntosPorPuesto": [
     25,
     18,
@@ -79,6 +79,11 @@
       "dia": 12,
       "titulo": "Un SaaS para gestionar tus SaaS",
       "descripcion": "Suscripción mensual para administrar tus suscripciones mensuales."
+    },
+    {
+      "dia": 13,
+      "titulo": "El botón que se escapa",
+      "descripcion": "Un botón imposible de clickear. Puntos extra si te insulta."
     }
   ],
   "entregas": [],
@@ -116,6 +121,11 @@
     {
       "dia": 11,
       "juzgado": "2026-12-12T18:18:17.279Z",
+      "resultados": []
+    },
+    {
+      "dia": 12,
+      "juzgado": "2026-12-13T17:48:45.412Z",
       "resultados": []
     }
   ],
