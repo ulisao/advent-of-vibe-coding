@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-13T17:48:45.944Z",
+  "generado": "2026-12-14T19:21:30.247Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 13,
+  "diaActual": 14,
   "puntosPorPuesto": [
     25,
     18,
@@ -84,6 +84,11 @@
       "dia": 13,
       "titulo": "El botón que se escapa",
       "descripcion": "Un botón imposible de clickear. Puntos extra si te insulta."
+    },
+    {
+      "dia": 14,
+      "titulo": "Red social para mascotas",
+      "descripcion": "Feed, stories, likes y un algoritmo que solo muestra gatos."
     }
   ],
   "entregas": [],
@@ -126,6 +131,11 @@
     {
       "dia": 12,
       "juzgado": "2026-12-13T17:48:45.412Z",
+      "resultados": []
+    },
+    {
+      "dia": 13,
+      "juzgado": "2026-12-14T19:21:29.713Z",
       "resultados": []
     }
   ],
