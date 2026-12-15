@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-14T19:21:30.247Z",
+  "generado": "2026-12-15T23:11:22.296Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 14,
+  "diaActual": 15,
   "puntosPorPuesto": [
     25,
     18,
@@ -89,6 +89,11 @@
       "dia": 14,
       "titulo": "Red social para mascotas",
       "descripcion": "Feed, stories, likes y un algoritmo que solo muestra gatos."
+    },
+    {
+      "dia": 15,
+      "titulo": "Código comentado línea por línea",
+      "descripcion": "// incrementa i en 1. Que cada comentario sea más largo que la línea que explica."
     }
   ],
   "entregas": [],
@@ -136,6 +141,11 @@
     {
       "dia": 13,
       "juzgado": "2026-12-14T19:21:29.713Z",
+      "resultados": []
+    },
+    {
+      "dia": 14,
+      "juzgado": "2026-12-15T23:11:21.830Z",
       "resultados": []
     }
   ],
