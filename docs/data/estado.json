@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-15T23:11:22.296Z",
+  "generado": "2026-12-16T14:26:17.243Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 15,
+  "diaActual": 16,
   "puntosPorPuesto": [
     25,
     18,
@@ -94,6 +94,11 @@
       "dia": 15,
       "titulo": "Código comentado línea por línea",
       "descripcion": "// incrementa i en 1. Que cada comentario sea más largo que la línea que explica."
+    },
+    {
+      "dia": 16,
+      "titulo": "Portfolio con demasiadas animaciones",
+      "descripcion": "Parallax, partículas, cursor custom y un loader de 8 segundos."
     }
   ],
   "entregas": [],
@@ -146,6 +151,11 @@
     {
       "dia": 14,
       "juzgado": "2026-12-15T23:11:21.830Z",
+      "resultados": []
+    },
+    {
+      "dia": 15,
+      "juzgado": "2026-12-16T14:26:16.720Z",
       "resultados": []
     }
   ],
