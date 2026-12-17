@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-16T14:26:17.243Z",
+  "generado": "2026-12-17T09:54:24.312Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 16,
+  "diaActual": 17,
   "puntosPorPuesto": [
     25,
     18,
@@ -99,6 +99,11 @@
       "dia": 16,
       "titulo": "Portfolio con demasiadas animaciones",
       "descripcion": "Parallax, partículas, cursor custom y un loader de 8 segundos."
+    },
+    {
+      "dia": 17,
+      "titulo": "Mate tracker con IA",
+      "descripcion": "Cuenta tus mates, analiza tu cebada y te recomienda yerba con machine learning."
     }
   ],
   "entregas": [],
@@ -156,6 +161,11 @@
     {
       "dia": 15,
       "juzgado": "2026-12-16T14:26:16.720Z",
+      "resultados": []
+    },
+    {
+      "dia": 16,
+      "juzgado": "2026-12-17T09:54:23.874Z",
       "resultados": []
     }
   ],
