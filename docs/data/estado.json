@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-17T09:54:24.312Z",
+  "generado": "2026-12-18T09:39:39.714Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 17,
+  "diaActual": 18,
   "puntosPorPuesto": [
     25,
     18,
@@ -104,6 +104,11 @@
       "dia": 17,
       "titulo": "Mate tracker con IA",
       "descripcion": "Cuenta tus mates, analiza tu cebada y te recomienda yerba con machine learning."
+    },
+    {
+      "dia": 18,
+      "titulo": "Asado as a Service",
+      "descripcion": "Microservicios para el asado: uno para el fuego, uno para el vacío y uno para aplaudir al asador."
     }
   ],
   "entregas": [],
@@ -166,6 +171,11 @@
     {
       "dia": 16,
       "juzgado": "2026-12-17T09:54:23.874Z",
+      "resultados": []
+    },
+    {
+      "dia": 17,
+      "juzgado": "2026-12-18T09:39:39.249Z",
       "resultados": []
     }
   ],
