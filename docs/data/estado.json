@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-18T09:39:39.714Z",
+  "generado": "2026-12-19T09:15:48.221Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 18,
+  "diaActual": 19,
   "puntosPorPuesto": [
     25,
     18,
@@ -109,6 +109,11 @@
       "dia": 18,
       "titulo": "Asado as a Service",
       "descripcion": "Microservicios para el asado: uno para el fuego, uno para el vacío y uno para aplaudir al asador."
+    },
+    {
+      "dia": 19,
+      "titulo": "Commits poéticos",
+      "descripcion": "Un historial de git escrito en sonetos, haikus o letras de cumbia."
     }
   ],
   "entregas": [],
@@ -176,6 +181,11 @@
     {
       "dia": 17,
       "juzgado": "2026-12-18T09:39:39.249Z",
+      "resultados": []
+    },
+    {
+      "dia": 18,
+      "juzgado": "2026-12-19T09:15:47.871Z",
       "resultados": []
     }
   ],
