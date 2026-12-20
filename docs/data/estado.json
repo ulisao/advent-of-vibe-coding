@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-19T09:15:48.221Z",
+  "generado": "2026-12-20T09:26:04.732Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 19,
+  "diaActual": 20,
   "puntosPorPuesto": [
     25,
     18,
@@ -114,6 +114,11 @@
       "dia": 19,
       "titulo": "Commits poéticos",
       "descripcion": "Un historial de git escrito en sonetos, haikus o letras de cumbia."
+    },
+    {
+      "dia": 20,
+      "titulo": "La app que pide todos los permisos",
+      "descripcion": "Cámara, micrófono, ubicación, contactos y tu alma. Para una linterna."
     }
   ],
   "entregas": [],
@@ -186,6 +191,11 @@
     {
       "dia": 18,
       "juzgado": "2026-12-19T09:15:47.871Z",
+      "resultados": []
+    },
+    {
+      "dia": 19,
+      "juzgado": "2026-12-20T09:26:04.294Z",
       "resultados": []
     }
   ],
