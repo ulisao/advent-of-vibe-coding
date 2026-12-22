@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-21T10:39:04.798Z",
+  "generado": "2026-12-22T10:17:23.909Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 21,
+  "diaActual": 22,
   "puntosPorPuesto": [
     25,
     18,
@@ -124,6 +124,11 @@
       "dia": 21,
       "titulo": "Un framework de JavaScript nuevo",
       "descripcion": "El mundo necesitaba otro. Con su propio lenguaje de templates, obvio."
+    },
+    {
+      "dia": 22,
+      "titulo": "El formulario imposible",
+      "descripcion": "Validaciones contradictorias, campos que se mueven y un 'Enviar' que borra todo."
     }
   ],
   "entregas": [],
@@ -206,6 +211,11 @@
     {
       "dia": 20,
       "juzgado": "2026-12-21T10:39:04.329Z",
+      "resultados": []
+    },
+    {
+      "dia": 21,
+      "juzgado": "2026-12-22T10:17:23.424Z",
       "resultados": []
     }
   ],
