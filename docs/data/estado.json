@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-23T10:06:06.547Z",
+  "generado": "2026-12-24T10:26:14.820Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 23,
+  "diaActual": 24,
   "puntosPorPuesto": [
     25,
     18,
@@ -134,6 +134,11 @@
       "dia": 23,
       "titulo": "Carta a Papá Noel escrita por un agente",
       "descripcion": "Un agente autónomo que escribe, revisa, refactoriza y despliega la carta a Papá Noel."
+    },
+    {
+      "dia": 24,
+      "titulo": "El slop definitivo",
+      "descripcion": "Nochebuena: juntá todo lo peor del mes en una sola obra maestra."
     }
   ],
   "entregas": [],
@@ -226,6 +231,11 @@
     {
       "dia": 22,
       "juzgado": "2026-12-23T10:06:06.046Z",
+      "resultados": []
+    },
+    {
+      "dia": 23,
+      "juzgado": "2026-12-24T10:26:14.251Z",
       "resultados": []
     }
   ],
