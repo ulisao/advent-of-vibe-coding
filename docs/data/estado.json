@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-24T10:26:14.820Z",
+  "generado": "2026-12-25T10:38:15.233Z",
   "repo": "ulisao/advent-of-vibe-coding",
   "anio": 2026,
   "primerDia": 5,
   "ultimoDia": 24,
   "zonaHoraria": "America/Argentina/Buenos_Aires",
-  "diaActual": 24,
+  "diaActual": 25,
   "puntosPorPuesto": [
     25,
     18,
@@ -236,6 +236,11 @@
     {
       "dia": 23,
       "juzgado": "2026-12-24T10:26:14.251Z",
+      "resultados": []
+    },
+    {
+      "dia": 24,
+      "juzgado": "2026-12-25T10:38:14.742Z",
       "resultados": []
     }
   ],
